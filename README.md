@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Lukas%20André&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developement&descSize=18&descAlignY=60" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Lukas%20Andr%C3%A9&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Development%20%7C%20Data%20Science%20and%20Machine%20Learning&descSize=18&descAlignY=60" width="100%" alt="banner"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=6366F1&width=640&lines=Full-Stack+Developer+%C2%B7+Laravel+%26+Symfony;Scalable+REST+APIs+%26+Database+Performance;AI+Engineering+%C2%B7+RAG+%C2%B7+SQL+Databases+%C2%B7+Docker+%C2%B7+CI%2FCD)](https://git.io/typing-svg)
 
